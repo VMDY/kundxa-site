@@ -290,7 +290,7 @@ export const faq = fr([
   },
   {
     q: "Combien de temps ça me demande ?",
-    r: "Environ une heure par semaine pendant la construction. Ensuite, le temps de lire votre résumé du matin.",
+    r: "Pendant la construction, vous nous montrez comment vous travaillez et vous validez ce qui part en production. Ensuite, le temps de lire votre résumé du matin.",
   },
 ] as const);
 
@@ -330,9 +330,9 @@ export const etapes = fr([
   {
     numero: "02",
     titre: "Construction",
-    court: "Brique par brique, testé sur vos vrais cas. Une heure de votre temps par semaine.",
+    court: "Brique par brique, testé sur vos vrais cas, validé par vous.",
     nousFaisons: "Nous construisons le système brique par brique et nous le testons sur vos vrais cas.",
-    vousFaites: "Une heure par semaine pour valider ce qui part en production.",
+    vousFaites: "Vous validez ce qui part en production.",
     vousRecevez: "Un système testé avant de toucher à vos clients.",
   },
   {
@@ -732,3 +732,82 @@ export const legal = {
   hebergeur: "Netlify, Inc. — 2325 3rd Street, Suite 296, San Francisco, CA 94107, États-Unis",
   hebergeurSite: "https://www.netlify.com",
 } as const;
+
+/* ------------------------------------------------------------ AGENT VOCAL */
+// Cette page propose un audit de 20 minutes, y compris dans l'en-tête et le menu.
+
+export const agentVocal = fr({
+  meta: {
+    titre: "Agent vocal pour artisans et petites entreprises",
+    description:
+      "Un agent vocal répond quand vous travaillez, note la demande et prend le rendez-vous dans votre agenda. Essayez-le au 09 74 06 47 40.",
+  },
+  hero: {
+    surtitre: "Agent vocal",
+    titre: ["Vos appels sont pris pendant que vous ", "travaillez", "."],
+    texte:
+      "Vous êtes sur un chantier, les mains prises, et le téléphone sonne. Notre agent vocal répond à votre place, note la demande et inscrit le rendez-vous dans votre agenda. Vous lisez le résumé quand vous êtes disponible.",
+    bouton: "Appeler le 09 74 06 47 40",
+    essai:
+      "C'est notre propre agent, une IA, qui décroche. L'appel est enregistré pour en établir le résumé. Demandez un rendez-vous ou posez une question : deux minutes suffisent pour vous faire une idée.",
+  },
+  fait: {
+    titre: ["Ce qu'il ", "fait", ""],
+    items: [
+      "Il répond quand vous ne pouvez pas décrocher.",
+      "Il demande le nom, le besoin et le numéro à rappeler.",
+      "Il propose les créneaux libres de votre agenda et réserve le rendez-vous.",
+      "Il vous envoie le résumé de l'appel sur le canal de votre choix : e-mail, SMS, WhatsApp ou Telegram.",
+    ],
+  },
+  neFaitPas: {
+    titre: ["Ce qu'il ne fait ", "pas", ""],
+    items: [
+      "Il ne se fait pas passer pour un humain : il annonce qu'il est une IA.",
+      "Il ne donne ni prix ni délai à votre place.",
+      "Il ne devine pas. Quand une demande sort du cadre prévu, il prend un message pour vous.",
+    ],
+  },
+  preuve: {
+    titre: ["Il travaille ", "déjà", ""],
+    texte:
+      "Il répond sur la ligne de Kundxa, celle que vous pouvez appeler. Un agent du même type répond aux clients d'un entrepreneur de la logistique et planifie ses rendez-vous.",
+  },
+  installation: {
+    titre: ["Comment nous ", "l'installons", ""],
+    etapes: [
+      "Un audit de vos appels, à distance, en 20 minutes : qui appelle, à quels moments, ce que l'agent peut traiter et ce qui doit vous revenir.",
+      "Un devis écrit, avec la date de mise en production.",
+      "La construction et les tests sur vos cas réels.",
+      "La mise en production, puis le suivi.",
+    ],
+    engagement:
+      "Ça tient en production, ou nous continuons gratuitement jusqu'à ce que ça tienne. Si la date glisse de notre fait, la phase en cours ne vous est pas facturée.",
+  },
+  questions: {
+    titre: ["Vos ", "questions", ""],
+    items: [
+      {
+        q: "Dois-je changer de numéro ?",
+        r: "C'est vous qui choisissez. Vous gardez votre numéro actuel, avec un renvoi d'appel vers l'agent, ou nous installons l'agent sur un nouveau numéro.",
+      },
+      {
+        q: "Dois-je savoir configurer quelque chose ?",
+        r: "Non. Nous installons l'agent et nous assurons la maintenance.",
+      },
+      {
+        q: "Combien ça coûte ?",
+        r: "Cela dépend du nombre d'appels, de votre agenda et de ce que l'agent doit savoir faire. Le devis vient après l'audit, sans engagement de votre part.",
+      },
+    ],
+  },
+  final: {
+    titre: ["L'essai vous parle ? Parlons de vos ", "appels", "."],
+    bouton: "Réserver un audit gratuit de 20 minutes",
+    boutonEntete: "Réserver un audit",
+    boutonMenu: "Réserver un audit de 20 minutes",
+    url: "https://cal.com/kundxa/audit-20-minutes",
+    ecrire: "Ou écrivez-nous :",
+    donnees: "Vos données et vos droits :",
+  },
+} as const);
