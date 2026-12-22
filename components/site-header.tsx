@@ -8,7 +8,7 @@ import { ButtonLink } from "@/components/ui/button";
 import { Container } from "@/components/ui/container";
 import { IconClose, IconMenu } from "@/components/ui/icons";
 import { cn } from "@/lib/cn";
-import { cta, nav, site } from "@/content/site";
+import { agentVocal, cta, nav, site } from "@/content/site";
 
 // Header fixe, bleu nuit, logo dore en couleur (le dore sur blanc est interdit
 // par la charte, 1,9:1).
@@ -26,6 +26,12 @@ export function SiteHeader() {
     document.addEventListener("keydown", onKey);
     return () => document.removeEventListener("keydown", onKey);
   }, [ouvert]);
+
+  // La page agent vocal propose son audit de 20 minutes à la place de l'appel de cadrage.
+  const reservation =
+    pathname === "/agent-vocal"
+      ? { href: agentVocal.final.url, court: agentVocal.final.boutonEntete, long: agentVocal.final.boutonMenu }
+      : { href: "/contact#appeler", court: cta.court, long: cta.principal };
 
   const actif = (href: string) => pathname === href || pathname.startsWith(`${href}/`);
 
@@ -65,8 +71,8 @@ export function SiteHeader() {
         </nav>
 
         <div className="flex items-center gap-3">
-          <ButtonLink href="/contact#appeler" size="sm" className="hidden sm:inline-flex">
-            {cta.court}
+          <ButtonLink href={reservation.href} size="sm" className="hidden sm:inline-flex">
+            {reservation.court}
           </ButtonLink>
           <button
             type="button"
@@ -100,8 +106,8 @@ export function SiteHeader() {
               </li>
             ))}
           </ul>
-          <ButtonLink href="/contact#appeler" className="mt-6 w-full">
-            {cta.principal}
+          <ButtonLink href={reservation.href} className="mt-6 w-full">
+            {reservation.long}
           </ButtonLink>
         </Container>
       </div>

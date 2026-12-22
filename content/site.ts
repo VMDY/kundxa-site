@@ -734,8 +734,7 @@ export const legal = {
 } as const;
 
 /* ------------------------------------------------------------ AGENT VOCAL */
-// Page de la campagne agent vocal. Elle propose un audit de 20 minutes, pas
-// l'appel de cadrage du reste du site.
+// Cette page propose un audit de 20 minutes, y compris dans l'en-tête et le menu.
 
 export const agentVocal = fr({
   meta: {
@@ -805,6 +804,8 @@ export const agentVocal = fr({
   final: {
     titre: ["L'essai vous parle ? Parlons de vos ", "appels", "."],
     bouton: "Réserver un audit gratuit de 20 minutes",
+    boutonEntete: "Réserver un audit",
+    boutonMenu: "Réserver un audit de 20 minutes",
     url: "https://cal.com/kundxa/audit-20-minutes",
     ecrire: "Ou écrivez-nous :",
     donnees: "Vos données et vos droits :",
