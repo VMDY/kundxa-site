@@ -6,6 +6,7 @@ const pages: { chemin: string; priorite: number; frequence: "monthly" | "yearly"
   { chemin: "/realisations", priorite: 0.9, frequence: "monthly" },
   { chemin: "/methode", priorite: 0.8, frequence: "monthly" },
   { chemin: "/offres", priorite: 0.8, frequence: "monthly" },
+  { chemin: "/agent-vocal", priorite: 0.8, frequence: "monthly" },
   { chemin: "/a-propos", priorite: 0.7, frequence: "monthly" },
   { chemin: "/contact", priorite: 0.8, frequence: "monthly" },
   { chemin: "/mentions-legales", priorite: 0.3, frequence: "yearly" },
