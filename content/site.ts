@@ -176,7 +176,7 @@ export const accueil = fr({
   },
   realisations: {
     surtitre: "Réalisations",
-    titre: ["Ce qui tourne déjà chez d'autres ", "dirigeants", "."],
+    titre: ["Ce que nous avons construit pour d'autres ", "dirigeants", "."],
     texte: "Des cas réels. Les noms des clients restent confidentiels.",
     lien: "Toutes les réalisations",
   },
@@ -514,13 +514,13 @@ export const cas = fr([
   {
     slug: "agent-vocal-logistique",
     surtitre: "Logistique · Agent vocal",
-    titre: "Un agent vocal répond quand le dirigeant ne peut pas.",
+    titre: "Un agent vocal pour répondre quand le dirigeant ne peut pas.",
     image: "/images/3d/cas-vocal.webp",
     situation:
-      "Un entrepreneur de la logistique, souvent sur le terrain, ne peut pas toujours décrocher. Chaque appel manqué était un client qui attendait.",
+      "Un entrepreneur de la logistique, souvent sur le terrain, ne pouvait pas toujours décrocher. Chaque appel manqué était un client qui attendait.",
     systeme:
-      "Un agent vocal construit sur Retell et entraîné sur ses données. Il répond aux clients, et il planifie des rendez-vous en son nom dans son agenda.",
-    revient: "Les demandes qui sortent du cadre lui sont transmises.",
+      "Un agent vocal construit sur Retell et entraîné sur ses données, conçu pour répondre aux clients et planifier des rendez-vous en son nom dans son agenda. Nous n'en assurons pas le suivi aujourd'hui.",
+    revient: "Les demandes qui sortent du cadre.",
   },
 ] as const);
 
@@ -528,11 +528,11 @@ export const realisations = fr({
   meta: {
     titre: "Réalisations",
     description:
-      "Des systèmes en production chez des dirigeants de TPE et PME : la situation de départ, le système construit, et ce qui revient au dirigeant.",
+      "Des systèmes construits pour des dirigeants de TPE et PME : la situation de départ, le système construit, et ce qui revient au dirigeant.",
   },
   hero: {
     surtitre: "Réalisations",
-    titre: ["Ce qui tourne en ", "production", "."],
+    titre: ["Ce que nous avons ", "construit", "."],
     texte:
       "Chaque cas suit le même ordre : la situation de départ, le système construit, et ce qui revient au dirigeant. Les noms des clients restent confidentiels.",
   },
@@ -771,7 +771,7 @@ export const agentVocal = fr({
   preuve: {
     titre: ["Il travaille ", "déjà", ""],
     texte:
-      "Il répond sur la ligne de Kundxa, celle que vous pouvez appeler. Un agent du même type répond aux clients d'un entrepreneur de la logistique et planifie ses rendez-vous.",
+      "Il répond sur la ligne de Kundxa, celle que vous pouvez appeler. Nous avons aussi construit un agent du même type pour un entrepreneur de la logistique.",
   },
   installation: {
     titre: ["Comment nous ", "l'installons", ""],
